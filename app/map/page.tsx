@@ -7,6 +7,13 @@ import { ArrowLeft, MapPin, AlertCircle, Loader2, ExternalLink, Calendar, Users,
 import { useState, useEffect } from 'react';
 import Footer from '@/components/footer';
 
+declare global {
+  interface Window {
+    L: any;
+    mapInstance: any;
+  }
+}
+
 interface DisasterMarker {
   id: number;
   state: string;
