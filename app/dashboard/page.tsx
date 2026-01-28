@@ -71,9 +71,6 @@ export default function DashboardPage() {
     };
   }, []);
 
-    fetchStats();
-  }, []);
-
   return (
     <div className="min-h-screen bg-gradient-to-b from-black via-slate-950 to-black flex flex-col">
       {/* Header */}
